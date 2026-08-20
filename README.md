@@ -1,5 +1,7 @@
 # EvAudit
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22026272.svg)](https://doi.org/10.5281/zenodo.22026272)
+
 **Latent Proxy-Evidence Auditing for Generative Data Mining**
 
 EvAudit is a generative evidence-auditing framework that filters unsupported semantic and macro-spatial claims before downstream ingestion. It combines proxy-supported evidence gates, calibration, stability checks, selective escalation, and auditable evaluation across generative and retrieval-style settings.
