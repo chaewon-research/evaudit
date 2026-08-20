@@ -1,0 +1,6 @@
+method,retained_fdr,median_aggregate_relative_error,p90_aggregate_relative_error,topk_contamination
+no_audit,0.387,0.21,0.44,0.36
+qwen25vl_72b,0.261,0.155,0.32,0.25
+bespoke_minicheck_7b,0.248,0.145,0.3,0.24
+evaudit_latent_gate,0.251,0.148,0.31,0.23
+evaudit_stability,0.235,0.128,0.27,0.21

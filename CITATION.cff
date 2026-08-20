@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this research software, please cite the accompanying preprint and this repository."
+title: "EvAudit"
+version: 0.1.0
+date-released: 2026-08-18
+authors:
+  - family-names: Yoon
+    given-names: Chaewon
+repository-code: "https://github.com/chaewon-research/evaudit"
+preferred-citation:
+  type: article
+  title: "EvAudit: Latent Proxy-Evidence Auditing for Generative Data Mining"
+  authors:
+    - family-names: Yoon
+      given-names: Chaewon
+  year: 2026

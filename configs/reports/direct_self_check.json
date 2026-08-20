@@ -1,0 +1,10 @@
+{
+  "method_id": "direct_self_check",
+  "method_name": "Direct self-check",
+  "model_revision": "llama3-8b",
+  "prompt_sha256": "462ed26d68f85fc44e07cf23f9f0c3ebf45b90c0682467d49ed3fd921e2cb7ed",
+  "threshold_source": "validation_only",
+  "raw_predictions_included": false,
+  "cluster_bootstrap_included": false,
+  "aggregate_counts_file": "report_confusion_counts.csv"
+}

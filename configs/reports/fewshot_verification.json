@@ -1,0 +1,10 @@
+{
+  "method_id": "fewshot_verification",
+  "method_name": "Few-shot verification",
+  "model_revision": "llama3-8b",
+  "prompt_sha256": "10182f87bee49cc9678a1973b9e308158337030ec4795fc7bae01e373e0c8487",
+  "threshold_source": "validation_only",
+  "raw_predictions_included": false,
+  "cluster_bootstrap_included": false,
+  "aggregate_counts_file": "report_confusion_counts.csv"
+}

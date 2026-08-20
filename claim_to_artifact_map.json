@@ -1,0 +1,29 @@
+{
+  "claim_families": [
+    "main_nsd",
+    "report_audit",
+    "qwen_spatial",
+    "minicheck_report",
+    "topology_replication",
+    "generator_stability_protocol",
+    "downstream_ingestion"
+  ],
+  "primary_files": {
+    "main_nsd": "reported_results.csv",
+    "report_audit": "report_confusion_counts.csv",
+    "qwen_spatial": "clustered_comparisons.csv",
+    "minicheck_report": "report_confusion_counts.csv",
+    "topology_replication": "topology_random_seeds.csv",
+    "downstream_ingestion": "downstream_ingestion_summary.csv",
+    "generator_stability_protocol": "generator_stability_config.json"
+  },
+  "resolution_scope": {
+    "all_included_aggregate_table_cells_resolve": true,
+    "raw_biometric_arrays_included": false,
+    "neural_decoder_checkpoints_included": false,
+    "per_claim_predictions_included": false,
+    "full_bootstrap_draws_included": false
+  },
+  "boundary": "The archive supports executable method validation and consistency checks for included aggregate results. See DATA_AVAILABILITY.md for excluded data and model assets.",
+  "schema_version": "1.0"
+}

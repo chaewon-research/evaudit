@@ -1,0 +1,12 @@
+{
+  "note": "License-compatible identifiers; raw manifests are not redistributed.",
+  "sha256": {
+    "D_weight": "97736c15ca7eae42c4c5d08822832583d4428000008f5f4e2ece341e03def8c1",
+    "D_crc": "4f4eb5b239db548d54cba3fd6702dcb0b127b8675ce86923a40e45c0fbb8b453",
+    "D_val": "31dced5f2b233255bd69bcfde8610f6de3d0c6c9e61e2ea38216cb5ee98eb2fb",
+    "D_test": "602534fd834c39df79626178f940c436893b028e7c0f54110c92fd92d4bf1f15",
+    "MindDiffuser_transfer": "32b3267eec557edf3f0eae2e0f6a2670101c979936ef718d4d717df8de26b26b",
+    "Qwen72B_subset": "d881ffde6e551967a6f924aa2365910546f4afb757bf7d51a42deb398acfe342"
+  },
+  "schema_version": "1.0"
+}

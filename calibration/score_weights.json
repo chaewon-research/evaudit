@@ -1,0 +1,25 @@
+{
+  "spatial": {
+    "intercept": -1.34,
+    "weights": {
+      "readout_uncertainty": 0.27,
+      "ensemble_disagreement": 0.24,
+      "mahalanobis": 0.29,
+      "angular_sparsity": 0.2
+    }
+  },
+  "semantic": {
+    "intercept": -1.18,
+    "weights": {
+      "readout_uncertainty": 0.25,
+      "ensemble_disagreement": 0.22,
+      "mahalanobis": 0.31,
+      "angular_sparsity": 0.22
+    }
+  },
+  "normalization": "rank_quantile_on_D_weight",
+  "pca_dimension": 32,
+  "knn_k": 10,
+  "lambda_w": 0.001,
+  "schema_version": "1.0"
+}

@@ -1,0 +1,10 @@
+{
+  "method_id": "qwen25vl_7b",
+  "method_name": "Qwen2.5-VL-7B",
+  "model_revision": "qwen2.5-vl-7b",
+  "prompt_sha256": "9464bafd96ee414a2a87813cb835e44c22f0e1c3ed00d03be1120fb5eb98056e",
+  "threshold_source": "validation_only",
+  "raw_predictions_included": false,
+  "cluster_bootstrap_included": false,
+  "aggregate_counts_file": "report_confusion_counts.csv"
+}

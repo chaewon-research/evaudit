@@ -1,0 +1,8 @@
+{
+  "samples": 5,
+  "temperatures": [0.4, 0.7],
+  "aggregation": "majority_label_then_highest_mean_logprob",
+  "max_new_tokens": 192,
+  "repetition_penalty": 1.0,
+  "evidence_interface": "normalized_tags_and_block_ids"
+}

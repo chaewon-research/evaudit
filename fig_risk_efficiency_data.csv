@@ -1,0 +1,21 @@
+method,efficiency,far,far_sd
+EvAudit,0.40,0.067,0.01
+EvAudit,0.48,0.076,0.011
+EvAudit,0.52,0.081,0.012
+EvAudit,0.58,0.105,0.014
+EvAudit,0.64,0.148,0.016
+Diffusion ensemble,0.40,0.087,0.015
+Diffusion ensemble,0.48,0.107,0.016
+Diffusion ensemble,0.52,0.126,0.018
+Diffusion ensemble,0.58,0.151,0.020
+Diffusion ensemble,0.64,0.187,0.023
+SelectiveNet,0.40,0.100,0.016
+SelectiveNet,0.48,0.120,0.017
+SelectiveNet,0.52,0.150,0.019
+SelectiveNet,0.58,0.178,0.021
+SelectiveNet,0.64,0.219,0.026
+CRC wrapper,0.40,0.112,0.017
+CRC wrapper,0.48,0.130,0.018
+CRC wrapper,0.52,0.157,0.020
+CRC wrapper,0.58,0.198,0.023
+CRC wrapper,0.64,0.237,0.027

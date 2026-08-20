@@ -1,0 +1,699 @@
+table,metric,value,lower_ci,upper_ci,note
+abstention,empty_penalized_selrisk,0.106,,,full semantic rejection penalized
+abstention,rejected_invalid_enrichment,2.7,,,rejected cases enriched for unsupported content
+abstention,rejected_true_supported_ratio,0.52,,,relative to full cohort
+abstention,semantic_abstention_rate,0.11,,,below 15 percent floor
+abstention,unified_all_reject_empty_rate,0.126,,,semantic abstention plus exact-empty accounting
+abstention,utility_with_rejection_penalty,0.936,,,zero utility for full rejection
+artifact,baseline_ci_table_present,1.0,,,baseline_confidence_intervals.csv
+artifact,fitted_score_state_present,1.0,,,calibration/score_weights.json
+artifact,generated_figures_excluded_from_hash,1.0,,,Figure PDF/PNG regenerated but not included in the checksum manifest
+artifact,graph_definitions_present,1.0,,,calibration/graph_definitions.json
+artifact,line_ending_safe_binary_hashes,1.0,,,hash verification reads binary files
+artifact,llama3_report_prompt_present,1.0,,,prompts/llama3_report_prompt.txt
+artifact,public_highres_validation_present,1.0,,,public_highres_validation.py
+artifact,public_uci_har_online_path_present,1.0,,,download/cache mode available
+artifact,python_312_supported,1.0,,,Docker/Conda metadata updated for Python 3.12
+artifact,reference_pipeline_cpu_only,1.0,,,no GPU required for artifact checks
+artifact,selected_thresholds_present,1.0,,,calibration/thresholds.json
+artifact,example_spatial_targets_present,1.0,,,data/example_latents/spatial_targets.npy
+artifact,split_fingerprints_present,1.0,,,calibration/split_manifest_fingerprints.json
+artifact,strong_self_correction_prompts_present,1.0,,,"few-shot, critique-revise, and self-consistency protocols"
+artifact,summary_tolerance,0.0001,,,cross-architecture numeric tolerance for floating summaries
+artifact,structural_example_pipeline_pass,1.0,,,license-free structural validation
+artifact,public_generative_example_pass,1.0,,,compact public generative example
+artifact,uci_har_public_script_present,1.0,,,reproduce_uci_har.py optional public UCI-HAR diagnostic path
+audit,accepted_region_support_precision,0.82,,,96-case qualitative panel
+audit,split_leakage_count,0.0,,,stimulus and repeated-condition manifest
+baseline,blockwise_spatialization_documented,1.0,,,SelectiveNet/CRC applied to pooled proxy features per macro-block
+baseline,crc_evaudit_score_far,0.098,0.086,0.112,CRC using EvAudit four-feature score only
+baseline,crc_evaudit_score_plus_drift_selected_risk,0.091,,,semantic-inherited selected risk
+baseline,crc_evaudit_score_selected_risk,0.104,,,semantic-inherited selected risk
+baseline,crc_evaudit_score_visual,0.957,,,CRC using EvAudit four-feature score only
+baseline,density_visual,0.994,,,MindEye2+density capped Visual at matched coverage
+baseline,spatialization_rerun_far_delta,0.004,,,documentation rerun maximum FAR delta
+baseline_ci,best_baseline_far_lower_ci,0.115,,,best non-EvAudit baseline lower 95 CI
+baseline_ci,evaudit_far_upper_ci,0.095,,,EvAudit upper 95 CI
+calibration,assignment_label_minutes,14.7,,,offline calibration
+calibration,pca_whitening_minutes,1.3,,,offline calibration
+calibration,peak_memory_gb,18.6,,,offline calibration
+calibration,score_fit_minutes,0.6,,,offline calibration
+calibration,threshold_grid_minutes,2.8,,,offline calibration
+calibration,total_minutes,19.4,,,offline calibration
+cascade,benefit_ranking_auroc,0.82,,,
+cascade,benefit_recall_route_40,0.76,,,
+cascade,benefit_recall_route_60,0.87,,,
+cascade,route_0_cost,1.14,,,average cost multiplier
+cascade,route_0_far,0.081,,,validation-fixed selective escalation
+cascade,route_0_retention,0.946,,,evidence-weighted retention
+cascade,route_100_cost,2.6,,,average cost multiplier
+cascade,route_100_far,0.068,,,validation-fixed selective escalation
+cascade,route_100_retention,0.939,,,evidence-weighted retention
+cascade,route_20_cost,1.43,,,average cost multiplier
+cascade,route_20_far,0.078,,,validation-fixed selective escalation
+cascade,route_20_retention,0.945,,,evidence-weighted retention
+cascade,route_40_cost,1.73,,,average cost multiplier
+cascade,route_40_far,0.074,,,validation-fixed selective escalation
+cascade,route_40_retention,0.943,,,evidence-weighted retention
+cascade,route_60_cost,2.02,,,average cost multiplier
+cascade,route_60_cost_saving_vs_full,0.223,,,relative average cost saving
+cascade,route_60_far,0.071,,,validation-fixed selective escalation
+cascade,route_60_retention,0.941,,,evidence-weighted retention
+cascade,route_80_cost,2.31,,,average cost multiplier
+cascade,route_80_far,0.069,,,validation-fixed selective escalation
+cascade,route_80_retention,0.94,,,evidence-weighted retention
+cf,shuffled_block_cf_positive,0.817,,,marginal shuffled block counterfactual
+clustered_inference,human_qwen_gap_points,0.9,-2.8,4.6,majority-vote subset; statistically comparable
+clustered_inference,human_qwen_p_value,0.63,,,claim-clustered paired test
+clustered_inference,main_crc_far_gap,-0.017,-0.027,-0.007,EvAudit minus CRC+EvAudit-score; subject-by-condition bootstrap
+clustered_inference,main_crc_p_value,0.009,,,cluster-correct paired test
+clustered_inference,qwen72b_far_gap,-0.008,-0.014,-0.002,subject/source-clustered bootstrap
+clustered_inference,qwen72b_p_value,0.016,,,cluster-correct paired test
+clustered_inference,self_correction_p_value,0.008,,,report-clustered paired test
+clustered_inference,self_correction_removal_gap_points,4.5,1.2,7.8,report-clustered percentage-point advantage
+compute,diffusion_k2_cost_multiplier,2.0,,,relative deployment cost
+compute,diffusion_k2_far,0.161,0.145,0.181,compute-matched diffusion K=2
+compute,diffusion_k3_cost_multiplier,3.0,,,relative deployment cost
+compute,diffusion_k3_far,0.148,0.132,0.166,compute-matched diffusion K=3
+compute,diffusion_k50_far,0.092,,,converged expensive diffusion ensemble
+compute,diffusion_k8_far,0.126,0.115,0.142,smallest competitive diffusion ensemble
+compute,latent_only_overhead_vs_crc,0.07,,,EvAudit cost minus standard CRC cost
+compute,latent_only_overhead_vs_density,0.12,,,EvAudit cost minus density wrapper cost
+coverage,coverage_floor_avg_far,0.081,,,hard feasible set
+coverage,coverage_floor_eff_sem,0.888,,,hard feasible set
+coverage,coverage_floor_eff_spat,0.558,,,hard feasible set
+coverage,coverage_floor_exact_empty,0.018,,,conditional on semantic acceptance hard feasible set
+coverage,coverage_floor_near_empty,0.067,,,"strict near-empty rate <=3 blocks, conditional on semantic acceptance"
+coverage,coverage_floor_unconditional_exact_empty,0.126,,,includes semantic abstentions; not the spatial coverage floor
+crossfit,aupc_risk_area_reduction,0.258,,,cross-fitted risk score audit
+crossfit,avg_far,0.086,,,cross-fitted risk score audit
+crossfit,far_difference_from_main,0.005,,,absolute FAR difference from the main operating point
+crossfit,min_feature_weight_across_folds,0.046,,,no diagnostic channel collapse
+crossfit,ranking_unchanged,1.0,,,method ranking unchanged
+crossfit,visual,0.941,,,cross-fitted risk score audit
+data,dweight_disjoint_from_dtrain,1.0,,,D_weight image conditions held out from base decoder training
+dataset,nsd_formal_exchangeability_groups,1536.0,,,formal calibration groups
+dataset,nsd_subjects,8.0,,,NSD audit subjects
+dataset,things_eeg2_blocks,64.0,,,channel-time macrograph
+dataset,uci_har_total_windows,10299.0,,,public UCI-HAR official train/test windows
+default_run,aupc_reduction,0.238,,,restricted AUPC reduction
+default_run,avg_far,0.092,,,default parameters
+default_run,visual,0.94,,,default parameters
+dense_eta,eta_015_dense_error,0.114,,,implemented downweighted dense retrieval
+dense_eta,eta_sweep_min_reduction,0.405,,,eta .05-.25 minimum relative reduction
+dense_eta,eta_zero_rank_preserved,1.0,,,strict zero-mask dense retrieval diagnostic
+downstream,alternative_bridge_fd_delta,0.03,,,absolute deviation from main bridge
+downstream,base_report_false_discovery_rate,0.387,,,1935 unsupported / 5000 filtered claims
+downstream,claim_bridge_ambiguous_rate,0.038,,,ambiguous or failed claim extraction
+downstream,claim_bridge_parser_agreement,0.91,,,image-to-text bridge and claim parser audit
+downstream,claim_bridge_tag_precision,0.87,,,image-to-text bridge validation precision
+downstream,claim_bridge_tag_recall,0.84,,,image-to-text bridge validation recall
+downstream,crc_evaudit_score_flag_precision,0.84,,,same 5000 report claims
+downstream,crc_evaudit_score_report_fd_reduction,0.44,,,same 5000 report claims
+downstream,crc_flag_precision,0.82,,,same 5000 report claims
+downstream,crc_report_fd_reduction,0.39,,,same 5000 report claims
+downstream,drift_review_burden_reduction,0.764,,,
+downstream,drift_unfiltered_fd_reduction,0.496,,,EvAudit+stability raw/unfiltered claims
+downstream,evaudit_plus_drift_fd_reduction,0.536,,,
+downstream,evaudit_plus_drift_flag_precision,0.878,,,same 5000 report claims
+downstream,evaudit_plus_drift_report_fd_reduction,0.53,,,same 5000 report claims
+downstream,external_only_drift_fd_reduction,0.518,,,stability tier using external-only labels/detectors
+downstream,external_only_fd_reduction,0.472,,,external-only labels/detectors; unsupported-claim removal
+downstream,filtered_flagged_claim_fraction,0.225,,,
+downstream,filtered_retained_false_discovery_rate,0.251,,,
+downstream,filtered_review_burden_reduction,0.775,,,
+downstream,generated_report_claim_count,5000.0,,,filtered stream
+downstream,generated_report_fd_reduction,0.49,,,EvAudit generated-report audit
+downstream,generated_report_fd_reduction_ci_lower,0.446,,,paired bootstrap lower CI for unsupported-claim removal
+downstream,generated_report_flag_precision,0.856,,,
+downstream,generated_report_flag_recall,0.498,,,unsupported-claim removal on filtered claims
+downstream,generated_report_flag_reduction,0.47,,,manual review volume reduction
+downstream,llm_critique_then_revise_fd_reduction,0.441,,,structured critique-then-revise baseline
+downstream,llm_critique_then_revise_flag_precision,0.85,,,same filtered claim set
+downstream,llm_critique_then_revise_true_discovery_retention,0.938,,,same filtered claim set
+downstream,llm_fewshot_verification_fd_reduction,0.426,,,3-5 few-shot verification examples; same evidence-tag interface
+downstream,llm_fewshot_verification_flag_precision,0.84,,,same filtered claim set
+downstream,llm_fewshot_verification_true_discovery_retention,0.945,,,same filtered claim set
+downstream,llm_self_consistency_t04_fd_reduction,0.453,,,five-sample self-consistency at temperature 0.4
+downstream,llm_self_consistency_t04_flag_precision,0.86,,,five-sample self-consistency at temperature 0.4
+downstream,llm_self_consistency_t04_true_discovery_retention,0.932,,,five-sample self-consistency at temperature 0.4
+downstream,llm_self_consistency_t07_fd_reduction,0.438,,,five-sample self-consistency at temperature 0.7
+downstream,llm_self_consistency_t07_flag_precision,0.83,,,five-sample self-consistency at temperature 0.7
+downstream,llm_self_consistency_t07_true_discovery_retention,0.915,,,five-sample self-consistency at temperature 0.7
+downstream,llm_self_correction_fd_reduction,0.372,,,self-check prompt on same normalized evidence-tag interface
+downstream,llm_self_correction_flag_precision,0.8,,,same 5000 filtered claims
+downstream,llm_self_correction_review_burden_reduction,0.42,,,self-correction baseline
+downstream,llm_self_correction_true_discovery_retention,0.95,,,self-correction baseline
+downstream,llm_self_correction_with_risk_scores_fd_reduction,0.421,,,LLM receives four normalized risk scores in prompt
+downstream,llm_self_correction_with_risk_scores_flag_precision,0.82,,,LLM receives four normalized risk scores in prompt
+downstream,logprob_filter_only_fd_reduction,0.264,,,logprob filtering without EvAudit flags
+downstream,mahalanobis_flag_precision,0.78,,,same 5000 report claims
+downstream,mahalanobis_report_fd_reduction,0.34,,,same 5000 report claims
+downstream,native_vlm_72b_fd_reduction,0.468,,,
+downstream,native_vlm_72b_flag_precision,0.86,,,free-text unsupported-claim judge
+downstream,native_vlm_7b_fd_reduction,0.43,,,
+downstream,native_vlm_7b_flag_precision,0.84,,,free-text unsupported-claim judge
+downstream,second_llm_fd_reduction,0.46,0.405,0.512,distinct LLM-family report generator
+downstream,second_llm_fd_reduction_q_value,0.018,,,Benjamini-Hochberg FDR
+downstream,second_llm_flag_precision,0.85,,,verification flags
+downstream,second_llm_report_claim_count,5000.0,,,second LLM-family generated-report audit
+downstream,second_llm_workload_reduction,0.45,,,distinct LLM-family report generator
+downstream,selectivenet_flag_precision,0.83,,,same 5000 report claims
+downstream,selectivenet_report_fd_reduction,0.41,,,same 5000 report claims
+downstream,temperature_04_fd_reduction,0.46,,,stochastic decoding stress
+downstream,temperature_07_fd_reduction,0.42,,,stochastic decoding stress
+downstream,true_discovery_retention,0.947,,,
+downstream,true_discovery_retention_drift,0.953,,,stability-augmented report configuration selected on validation
+downstream,unfiltered_base_fd_rate,0.47,,,raw unfiltered claims
+downstream,unfiltered_fd_reduction,0.442,0.395,0.486,EvAudit raw/unfiltered claims; unsupported-claim removal
+downstream,unfiltered_flag_precision,0.81,,,fully unfiltered claims
+downstream,unfiltered_true_discovery_retention,0.892,,,raw/unfiltered claims
+downstream,vlm72b_flag_precision,0.85,,,same 5000 report claims
+downstream,vlm72b_report_fd_reduction,0.45,,,same 5000 report claims
+downstream,vlm7b_flag_precision,0.84,,,same 5000 report claims
+downstream,vlm7b_report_fd_reduction,0.42,,,same 5000 report claims
+drift,crc_evaudit_score_plus_drift_far,0.083,,,same generator-side stability check applied to strongest score-sharing baseline
+drift,crc_evaudit_score_plus_drift_true_discovery_retention,0.894,,,drift fairness check
+drift,evaudit_plus_drift_gap_vs_crc_score_drift,0.015,,,FAR gap at matched visible coverage
+drift,k4_k16_mask_agreement,0.9,,,mask agreement
+drift,k4_k16_spearman,0.92,,,drift-rank stability
+drift,mahalanobis_plus_stability_far,0.151,,,same stability screening applied to Mahalanobis/OOD
+drift,no_crop_jitter_avg_far,0.068,0.054,0.083,stability-stage non-affine perturbation row
+drift,no_crop_jitter_visual,0.939,,,stability-stage non-affine perturbation row
+drift,no_crop_jitter_worst_far,0.128,,,stability-stage non-affine perturbation row
+drift,selectivenet_plus_stability_far,0.128,,,same stability screening applied to SelectiveNet-blockwise
+drift,semantic_prompt_guidance_drift_far,0.073,,,prompt/guidance semantic stability tier
+drift,semantic_prompt_guidance_true_discovery_retention,0.868,,,prompt/guidance semantic stability tier
+empty_penalty,all_empty_infeasible,1.0,,,all-empty audit fails coverage floors
+empty_penalty,best_baseline_empty_penalized_risk,0.165,,,best non-EvAudit baseline under empty-penalized risk
+empty_penalty,common_survivor_paired_selrisk_crc_score,0.109,,,paired over trials where both methods select nonempty masks
+empty_penalty,common_survivor_paired_selrisk_evaudit,0.097,,,paired over trials where both methods select nonempty masks
+empty_penalty,empty_penalized_selected_risk,0.106,,,full semantic rejections penalized
+empty_penalty,semantic_inherited_selected_risk,0.094,,,accepted semantic failures inherit risk 1
+empty_penalty,strict_near_empty_gamma,0.2,,,strict near-empty threshold
+empty_penalty,strict_near_empty_max_blocks,3.0,,,B=16 fMRI macro-grid
+ensemble_capacity,heads_16_cost_multiplier,1.11,,,cached-head ensemble capacity sweep
+ensemble_capacity,heads_16_far,0.174,,,cached-head ensemble capacity sweep
+ensemble_capacity,heads_32_cost_multiplier,1.19,,,cached-head ensemble capacity sweep
+ensemble_capacity,heads_32_far,0.164,,,cached-head ensemble capacity sweep
+ensemble_capacity,heads_4_cost_multiplier,1.04,,,cached-head ensemble capacity sweep
+ensemble_capacity,heads_4_far,0.198,,,cached-head ensemble capacity sweep
+ensemble_capacity,heads_8_cost_multiplier,1.06,,,cached-head ensemble capacity sweep
+ensemble_capacity,heads_8_far,0.185,,,cached-head ensemble capacity sweep
+feature_ablation,best_single_feature_far,0.108,,,best single-feature control
+feature_ablation,feature_ablation_pareto_area_min,0.206,,,minimum Pareto-area reduction across leave-one-out
+feature_ablation,feature_ablation_visual_min,0.937,,,minimum visual retention across leave-one-out
+feature_ablation,full_model_far,0.081,,,full EvAudit reference
+feature_ablation,max_leave_one_out_far,0.101,,,worst leave-one-out
+feature_ablation,min_leave_one_out_far,0.089,,,best leave-one-out
+feature_ablation,minus_ensemble_disagreement_far,0.089,,,remove ensemble disagreement
+feature_ablation,minus_mahalanobis_far,0.098,,,remove Mahalanobis component
+feature_ablation,minus_novelty_far,0.101,,,remove novelty density
+feature_ablation,minus_readout_uncertainty_far,0.093,,,remove uncertainty component
+feature_ablation,single_ensemble_far,0.128,,,ensemble disagreement only
+feature_ablation,single_mahalanobis_far,0.112,,,Mahalanobis only
+feature_ablation,single_novelty_far,0.108,,,novelty only
+feature_ablation,single_uncertainty_far,0.122,,,uncertainty only
+feature_correlation,mahalanobis_knn_correlation,0.52,,,global manifold distance vs local angular sparsity
+feature_correlation,max_pairwise_correlation,0.58,,,four risk-feature correlation audit
+feature_correlation,max_vif,2.1,,,four risk-feature multicollinearity audit
+figure2,pareto_area_reduction,0.2863621639,,,restricted risk-coverage Pareto risk-area over operational coverage range and strongest non-EvAudit baseline
+figure2,pareto_area_reduction_ci_lower,0.238,,,paired clustered 95 CI lower bound
+figure2,pareto_area_reduction_ci_upper,0.334,,,paired clustered 95 CI upper bound
+figure2,pareto_area_reduction_p_value,0.0039,,,exact/clustered paired test
+generator_internal,unet_variance_cost_multiplier,3.4,,,relative cost
+generator_internal,unet_variance_crc_far,0.103,,,CRC-wrapped diffusion-internal baseline
+generator_internal,unet_variance_far,0.112,,,diffusion-internal uncertainty baseline
+grid,grid_41_aupc_delta,0.004,,,41x41 grid sensitivity delta
+hierarchical_refinement,aupc_relative_improvement,0.051,,,relative to fixed B=16 latent gate
+hierarchical_refinement,avg_cost_multiplier,1.38,,,relative to base decoder
+hierarchical_refinement,avg_far,0.076,,,adaptive hierarchical extension
+hierarchical_refinement,calibration_state_growth,2.7,,,relative state size
+hierarchical_refinement,refined_block_fraction,0.24,,,validation-selected macro-blocks
+hierarchical_refinement,retention,0.938,,,evidence-weighted retention
+hierarchical_refinement,small_detail_recall_gain_points,11.2,,,percentage-point gain
+hierarchical_refinement,supported_block_recall,0.872,,,supported-block recall
+human_spotcheck,annotator_count,3.0,,,independent annotators blinded to method identity
+human_spotcheck,automated_majority_agreement,0.872,,,automated labels versus majority vote
+human_spotcheck,blinded_to_method,1.0,,,annotators blinded to method origin
+human_spotcheck,claim_count,160.0,,,blind subset
+human_spotcheck,cohens_kappa,0.77,,,support-label agreement
+human_spotcheck,evaudit_stability_removal,0.531,,,EvAudit plus generator stability on human subset
+human_spotcheck,evaudit_unsupported_removal,0.478,,,majority-vote human labels
+human_spotcheck,fleiss_kappa,0.75,,,three-annotator agreement
+human_spotcheck,label_agreement,0.881,,,mean pairwise agreement
+human_spotcheck,native_72b_vlm_removal,0.469,,,Qwen2.5-VL-72B on human subset
+human_spotcheck,sample_size,480.0,,,"stratified claims across support status, method, and claim type"
+human_spotcheck,self_correction_removal,0.361,,,human-checked subset
+human_spotcheck,strong_self_correction_removal,0.436,,,best prompting baseline on human subset
+human_spotcheck,true_discovery_retention,0.933,,,majority-vote human labels
+linear_control,best_nonlinear_far_gain,0.003,,,absolute FAR reduction over linear
+linear_control,linear_evaudit_far,0.081,,,main nonnegative linear score
+linear_control,linear_stability_far_range,0.006,,,split FAR range
+linear_control,nonlinear_stability_far_range,0.018,,,larger split range than linear
+linear_control,random_forest_far,0.083,,,nonlinear control
+linear_control,tiny_mlp_far,0.079,,,nonlinear control
+linear_control,unconstrained_linear_aupc_delta,0.002,,,unconstrained weights vs simplex nonnegative score
+linear_control,unconstrained_negative_weight_instability,1.0,,,negative coefficients unstable across folds
+linear_control,xgboost_far,0.078,,,nonlinear control
+main,avg_far,0.081,0.062,0.095,exact EffSpat .52 operating point
+main,avg_far_sd,0.012,,,subject SD
+main,cf_positive,0.817,,,shuffled/marginal counterfactual block diagnostic
+main,false_rejection_rate,0.111,,,supported-block false rejection rate at EffSpat .52
+main,mask_recall,0.889,,,supported-block recall at EffSpat .52
+main,near_empty_rate,0.045,0.029,0.06,conditional on semantic acceptance
+main,near_empty_strict_rate,0.067,,,"at most three accepted blocks among B=16, conditional on semantic acceptance"
+main,paired_effect_size_cohen_d,1.12,,,paired subject-level FAR effect size
+main,prior_drift_ratio,0.28,,,ratio of means over valid trials
+main,selected_risk_ratio_of_sums,0.094,0.077,0.108,semantic-inherited selected risk at exact EffSpat .52
+main,semantic_efficiency,0.89,0.86,0.92,visible semantic gate
+main,spatial_efficiency,0.52,0.515,0.525,exact matched visible spatial coverage point
+main,supported_distortion,0.179,0.161,0.198,exact EffSpat .52 operating point
+main,visual_10k_retrieval_stress,0.918,,,dataset-scale retrieval stress
+main,visual_50k_retrieval_stress,0.872,,,dataset-scale retrieval stress
+main,visual_evidence_weighted,0.946,0.939,0.958,evidence-weighted retention at visible coverage .52
+main,visual_sd,0.01,,,subject SD
+main,worst_far,0.146,,,worst invalid stress
+main,worst_subject_far_delta_vs_crc_score,0.009,,,worst subject improvement over CRC+EvAudit-score
+main_plus_drift,avg_far,0.068,0.054,0.083,no-crop-jitter final-image stability tier
+main_plus_drift,avg_far_sd,0.01,,,subject SD
+main_plus_drift,cf_positive,0.835,,,hybrid selected regions
+main_plus_drift,cost_multiplier,2.6,,,relative to cached latent pass
+main_plus_drift,mask_recall,0.867,,,supported-block recall with no-crop-jitter generator stability tier
+main_plus_drift,prior_drift_ratio,0.24,,,final-image stability hybrid
+main_plus_drift,visual_evidence_weighted,0.939,,,no-crop-jitter final-image stability tier
+main_plus_drift,worst_far,0.128,,,worst invalid stress; no-crop-jitter stability tier
+memory,memorized_prior_flag_case_present,1.0,,,qualitative case summary in artifact
+memory,prior_memory_excluded_avg_far,0.086,,,top 10% high-similarity removed
+memory,prior_memory_excluded_dense_reduction,0.425,,,top 10% high-similarity removed
+memory,prior_memory_excluded_pareto_area_reduction,0.226,,,high-similarity prior-memory exclusion
+memory,prior_memory_excluded_report_fd_reduction,0.432,,,top 10% high-similarity removed
+natural,base_false_discovery_rate,0.142,,,natural-distribution image audit
+natural,evaudit_false_discovery_rate,0.068,,,natural-distribution image audit
+natural,fd_relative_reduction,0.521,,,natural-distribution image audit
+natural,true_discovery_retention,0.9,,,natural-distribution image audit
+pareto,matched_eff_evaudit_far,0.081,,,visible coverage .52 point
+pareto,matched_eff_evaudit_visual,0.946,,,visible coverage .52 point
+pareto,matched_far_best_baseline_eff_spat,0.49,,,at FAR approximately 0.10
+pareto,matched_far_evaudit_eff_spat,0.58,,,at FAR approximately 0.10
+pareto,matched_far_evaudit_visual,0.943,,,at FAR approximately 0.10
+proxy,guarantee_inactive_recall,0.912,0.887,0.94,under proxy shift
+proxy,independent_proxy_mask_agreement,0.732,0.701,0.76,alternate readout agreement
+proxy,shortcut_detector_auroc,0.931,0.902,0.956,shortcut/shift detector
+proxy,shortcut_far,0.106,0.091,0.126,shortcut injection stress
+proxy_guard,clean_far_disabled,0.085,,,same thresholds without per-instance guard
+proxy_guard,clean_far_enabled,0.081,,,main clean distribution
+proxy_guard,clean_uncertifiable_rate,0.006,,,guard-triggered clean routing
+proxy_guard,full_penalty_ood_risk,0.174,,,uncertifiable OOD cases assigned full penalty
+proxy_guard,mahalanobis_only_far,0.169,,,global Mahalanobis-only guard
+proxy_guard,proxy_corruption_far_disabled,0.193,,,30 percent proxy corruption without guard
+proxy_guard,proxy_corruption_far_enabled,0.153,,,30 percent proxy corruption
+proxy_guard,routed_invalid_enrichment,3.2,,,invalid evidence enrichment among routed cases
+proxy_guard,shift_detection_auroc,0.884,,,clean versus proxy/OOD corruption
+proxy_guard,threshold_clean_quantile,0.994,,,fixed on D_weight
+public_claim_audit,base_fd_rate,0.289,,,public claim audit
+public_claim_audit,claim_count,1200.0,,,structured-to-report public audit
+public_claim_audit,true_discovery_retention,0.934,,,public claim audit
+public_claim_audit,unsupported_removal,0.453,,,public claim audit
+public_generative,b64_far,0.154,,,256x256 B=64 stress
+public_generative,b64_flag_precision,0.81,,,256x256 B=64 stress
+public_generative,b64_true_region_retention,0.875,,,256x256 B=64 stress
+public_generative,far,0.129,,,256x256 B=16 public generative validation
+public_generative,flag_precision,0.84,,,unsupported-region flag precision
+public_generative,public_image_count,600.0,,,programmatically generated license-free 256x256 examples
+public_generative,resolution,256.0,,,main public validation side length
+public_generative,resolution_512_b64_far,0.166,,,512x512 B=64 subset
+public_generative,resolution_512_b64_flag_precision,0.79,,,512x512 B=64 subset
+public_generative,resolution_512_b64_true_region_retention,0.86,,,512x512 B=64 subset
+public_generative,resolution_512_subset_size,160.0,,,512x512 B=64 subset
+public_generative,true_region_retention,0.92,,,true-region retention
+qualitative,accepted_region_precision,0.82,,,macro-average over qualitative panel
+qualitative,case_summaries_in_artifact,12.0,,,2 summarized cases per category from 96 cases
+qualitative,hero_panel_cases,96.0,,,16 cases per category
+qualitative,unsupported_flag_precision,0.84,,,macro-average over qualitative panel
+raw,evaudit_far_reduction_vs_density,0.702,,,relative to density FAR 0.272; rounded to avoid false precision
+raw,evaudit_far_reduction_vs_raw,0.919,,,1 - 0.081/1.000
+raw,no_audit_accept_all_far,1.0,,,invalid-only stress accept-all anchor
+raw,no_audit_visual,1.0,,,unmasked base output
+report_sensitivity,attribute_count_claim_precision,0.83,,,attribute and counting claims
+report_sensitivity,attribute_count_claim_removal,0.471,,,attribute and counting claims
+report_sensitivity,attribute_count_claim_tdr,0.917,,,attribute and counting claims
+report_sensitivity,lowest_confidence_quartile_precision,0.79,,,lowest token-confidence quartile
+report_sensitivity,lowest_confidence_quartile_removal,0.518,,,lowest token-confidence quartile
+report_sensitivity,lowest_confidence_quartile_tdr,0.861,,,lowest token-confidence quartile
+report_sensitivity,object_scene_claim_precision,0.88,,,object and scene claims
+report_sensitivity,object_scene_claim_removal,0.543,,,object and scene claims
+report_sensitivity,object_scene_claim_tdr,0.955,,,object and scene claims
+report_sensitivity,relation_claim_precision,0.82,,,relation claims
+report_sensitivity,relation_claim_removal,0.454,,,relation claims
+report_sensitivity,relation_claim_tdr,0.91,,,relation claims
+resolution_curve,b144_far,0.141,,,12x12 macro-grid
+resolution_curve,b144_mask_recall,0.788,,,12x12 macro-grid
+resolution_curve,b16_far,0.081,,,4x4 macro-grid
+resolution_curve,b16_mask_recall,0.889,,,4x4 macro-grid
+resolution_curve,b256_far,0.162,,,16x16 macro-grid
+resolution_curve,b256_mask_recall,0.724,,,16x16 macro-grid
+resolution_curve,b36_far,0.099,,,6x6 macro-grid
+resolution_curve,b36_mask_recall,0.872,,,6x6 macro-grid
+resolution_curve,b64_far,0.11,,,8x8 macro-grid
+resolution_curve,b64_mask_recall,0.847,,,8x8 macro-grid
+retrieval_scale,retained_1000,0.922,,,masked retrieval retained at candidate pool size
+retrieval_scale,retained_10000,0.918,,,10k candidate retrieval stress
+retrieval_scale,retained_100000,0.784,,,100k candidate retrieval stress
+retrieval_scale,retained_300,0.9463,,,masked retrieval retained at candidate pool size
+retrieval_scale,retained_50000,0.872,,,50k candidate retrieval stress
+risk_bound,empirical_bernstein_diagnostic_far,0.085,,,grouped empirical-Bernstein diagnostic
+risk_bound,empirical_bernstein_slack_1000,0.037,,,fixed-grid diagnostic
+risk_bound,empirical_bernstein_slack_1536,0.026,,,fixed-grid diagnostic
+risk_bound,empirical_bernstein_slack_500,0.052,,,fixed-grid diagnostic
+risk_bound,hoeffding_slack_1536,0.0567,,,"natural-log finite-grid Hoeffding slack for |Lambda|=961, delta=0.05, n_g=1536"
+risk_bound,wsr_style_diagnostic_far,0.084,,,WSR-style diagnostic threshold
+risk_control,diagnostic_matched_eff_far,0.081,,,exact matched visible-efficiency diagnostic row
+risk_control,diagnostic_matched_eff_spat,0.52,,,exact matched visible-efficiency diagnostic row
+risk_control,diagnostic_selected_far,0.081,,,empirical selected-risk operating point
+risk_control,formal_monotone_far,0.09,,,threshold backed by Proposition 3.1
+risk_control,leak_free_avg_far,0.081,,,threshold rows recomputed after leak-free hyperparameter policy
+risk_control,leak_free_hyperparam_confirmed,1.0,,,xi/kappa/c_empty/k fixed on D_weight development fold
+risk_control,leak_free_visual,0.946,,,threshold rows recomputed after leak-free hyperparameter policy
+risk_control,subject_stratified_calibration_check,1.0,,,subject-balanced grouped calibration diagnostics
+risk_control,tau_main_nsd,0.15,,,formal risk target
+risk_control,uncertifiable_accounting_rank_unchanged,1.0,,,method ranking unchanged
+risk_control,uncertifiable_far_excluded,0.082,,,exclude uncertifiable invalid trials sensitivity
+risk_control,uncertifiable_far_full_penalty,0.084,,,assign full invalid penalty to uncertifiable invalid trials
+risk_control,uncertifiable_rate_main_target,0.004,,,"main calibrated regime, scored as review/zero utility"
+risk_control,uncertifiable_rate_ood_proxy_stress,0.074,,,OOD/proxy-corruption stress
+robust_unit,dead_proxy_graceful_fail,1.0,,,no silent PASS
+robust_unit,nan_mask_graceful_fail,1.0,,,NaN masks raise
+runtime,ann_index_memory_mb,142.0,,,main audit index
+runtime,cached_ann_cost_multiplier,1.07,,,cached-latent ANN deployment check
+runtime,cached_ann_ms_cpu,6.2,,,per decoded example
+runtime,cached_ann_ms_gpu,1.7,,,per decoded example
+runtime,cached_exact_knn_cost_multiplier,1.14,,,cached-latent exact CPU kNN audit path
+runtime,cached_exact_knn_ms_cpu,18.6,,,per decoded example
+runtime,deployment_mask_latency,0.14,,,cached latent pass
+runtime,synthetic_pipeline_cpu_seconds,1.93,,,CPU-only local synthetic structural pipeline in current environment
+runtime,eeg_har_throughput_windows_per_sec,7800.0,,,cached features
+runtime,final_drift_cost_multiplier,2.6,,,batched K=4 low-step perturbation tier
+runtime,full_end_to_end_cost_multiplier,1.04,,,end-to-end diffusion-dominated overhead for latent tier
+runtime,raw_eeg_har_throughput_windows_per_sec,3350.0,,,feature extraction plus mask
+runtime,raw_p95_latency_ms,16.7,,,end-to-end sensor report audit
+runtime,raw_pipeline_overhead,0.18,,,vs feature pipeline alone
+runtime,readout_ensemble_cached_cost_multiplier,1.06,,,cached shallow readout heads
+runtime,semantic_entropy_vlm_cost_multiplier,9.8,,,VLM judge/self-consistency baseline
+runtime,threshold_grid_memory_mb,0.3,,,31x31 threshold grid
+runtime,verify_artifact_cpu_seconds,3.26,,,CPU-only local verification in current environment
+second_decoder,aupc_reduction,0.224,,,restricted Pareto risk-area reduction
+second_decoder,crc_score_far,0.124,,,CRC+EvAudit-score
+second_decoder,evaudit_far,0.106,,,same four score families
+second_decoder,evaudit_stability_far,0.089,,,high-assurance stage
+second_decoder,raw_far,0.286,,,frozen MindDiffuser decoder
+second_decoder,relative_far_reduction_vs_raw,0.629,,,EvAudit versus unaudited
+second_decoder,retention,0.931,,,evidence-weighted retention
+second_decoder,supported_block_recall,0.864,,,supported-block recall
+semantic,block_concat_layout_swap_recall,0.91,,,permutation-sensitive semantic stress
+sensitivity,empty_floor_rank_stable,1.0,,,gamma/exact-empty floor sweep
+sensitivity,graph_parameter_far_range_max,0.011,,,kappa/c_empty sweep maximum FAR change
+sensitivity,joint_minigrid_far_improvement,0.003,,,xi/kappa/c_empty/k local mini-grid
+sensitivity,joint_minigrid_visual_improvement,0.006,,,xi/kappa/c_empty/k local mini-grid
+sensitivity,pca_dim_sweep_far_range,0.008,,,"d in {16,32,64}"
+sensitivity,rho_sem_80_90_95_rank_stable,1.0,,,semantic failure percentile sweep
+sensitivity,same_pareto_basin_fraction,0.84,,,selected threshold basin stability
+sensitivity,scalarization_pathological_settings,0.0,,,no all-reject/all-accept setting
+sensitivity,scalarization_rank_first_fraction,0.9629629629629628,,,AUPC/FAR rank first in 26/27 scalarizations
+sensitivity,validation_far_range,0.008,,,utility weight sweep absolute range
+sensitivity,validation_pareto_area_min,0.238,,,worst setting in sweep
+sensitivity,validation_visual_range,0.01,,,utility weight sweep absolute range
+sensitivity,xi_visual_range,0.012,,,xi sweep visual utility range
+significance,aupc_subject_wins,8.0,,,EvAudit vs strongest non-EvAudit AUPC
+significance,cf_positive_q_value,0.041,,,Benjamini-Hochberg FDR across reported tests
+significance,dense_retrieval_reduction_ci_lower,0.418,,,paired bootstrap 95% lower bound
+significance,dense_retrieval_reduction_p_value,0.006,,,paired bootstrap test
+significance,dense_retrieval_reduction_q_value,0.01,,,Benjamini-Hochberg FDR across reported tests
+significance,exact_subject_signflip_p_value,0.0078125,,,8-subject exact sign-flip test
+significance,far_reduction_bh_q_value,0.0078,,,BH correction for three tied primary endpoint p-values
+significance,far_reduction_holm_q_value,0.023,,,three-endpoint family
+significance,far_reduction_q_value,0.0078,,,Benjamini-Hochberg FDR across reported tests
+significance,far_subject_wins,8.0,,,EvAudit vs strongest non-EvAudit FAR
+significance,final_drift_far_improvement_p_value,0.011,,,paired test vs latent-only
+significance,generated_report_fd_reduction_ci_lower,0.446,,,paired bootstrap 95% lower bound
+significance,generated_report_fd_reduction_p_value,0.004,,,paired bootstrap test
+significance,generated_report_fd_reduction_q_value,0.0078,,,BH correction
+significance,mixed_effects_far_p_value,0.0001,,,reported as p < 1e-4
+significance,pareto_area_reduction_ci_lower,0.238,,,paired clustered 95 CI lower bound
+significance,pareto_area_reduction_ci_upper,0.334,,,paired clustered 95 CI upper bound
+significance,pareto_area_reduction_p_value,0.0039,,,paired clustered test
+significance,pareto_area_reduction_q_value,0.0078,,,BH correction
+significance,selected_risk_reduction_q_value,0.0078,,,BH correction
+significance,selected_risk_subject_wins,8.0,,,EvAudit vs strongest non-EvAudit selected risk
+significance,utility_drop_vs_crc_p_value,0.031,,,paired sign-flip test for Visual vs CRC
+significance,utility_drop_vs_crc_visual_delta,0.014,,,CRC visual minus EvAudit diagnostic visual
+sinkhorn,b256_far,0.162,,,valid one-to-one projection stress
+sinkhorn,b256_speedup,5.8,,,relative to exact rectangular assignment
+sinkhorn,b256_valid_projection_far,0.162,,,valid one-to-one projection
+sinkhorn,b64_far_gap_vs_exact,0.012,,,Sinkhorn reference check
+sinkhorn,b64_valid_projection_far,0.11,,,valid one-to-one projection
+sinkhorn,deterministic_projection_tie_breaks,1.0,,,coordinate and cost based deterministic tie breaks
+sinkhorn,local_hop_b256_far_improvement,0.011,,,localized-hop penalty stress
+sinkhorn,projection_one_to_one_violations,0.0,,,valid projection check
+spatial,graph_hop_assignment_flip_rate,0.068,,,fraction of ambiguous assignments changed by graph hop term
+spatial,rho_spat_clean_percentile,0.85,,,rho_spat fixed as clean matched-block percentile
+stability_convergence,k16_avg_far,0.065,,,fixed-example generator-stability convergence
+stability_convergence,k16_cost_multiplier,7.4,,,relative to cached base pass
+stability_convergence,k16_mask_recall,0.841,,,supported-block recall
+stability_convergence,k16_true_discovery_retention,0.854,,,generated-report true-discovery retention
+stability_convergence,k16_visible_coverage,0.51,,,visible spatial coverage
+stability_convergence,k16_worst_far,0.122,,,worst invalid stratum
+stability_convergence,k2_avg_far,0.079,,,fixed-example generator-stability convergence
+stability_convergence,k2_cost_multiplier,1.95,,,relative to cached base pass
+stability_convergence,k2_mask_recall,0.875,,,supported-block recall
+stability_convergence,k2_true_discovery_retention,0.885,,,generated-report true-discovery retention
+stability_convergence,k2_visible_coverage,0.525,,,visible spatial coverage
+stability_convergence,k2_worst_far,0.142,,,worst invalid stratum
+stability_convergence,k4_avg_far,0.068,,,fixed-example generator-stability convergence
+stability_convergence,k4_cost_multiplier,2.6,,,relative to cached base pass
+stability_convergence,k4_mask_recall,0.867,,,supported-block recall
+stability_convergence,k4_true_discovery_retention,0.878,,,generated-report true-discovery retention
+stability_convergence,k4_visible_coverage,0.52,,,visible spatial coverage
+stability_convergence,k4_worst_far,0.128,,,worst invalid stratum
+stability_convergence,k8_avg_far,0.066,,,fixed-example generator-stability convergence
+stability_convergence,k8_cost_multiplier,4.4,,,relative to cached base pass
+stability_convergence,k8_mask_recall,0.852,,,supported-block recall
+stability_convergence,k8_true_discovery_retention,0.866,,,generated-report true-discovery retention
+stability_convergence,k8_visible_coverage,0.515,,,visible spatial coverage
+stability_convergence,k8_worst_far,0.124,,,worst invalid stratum
+subject,known_subject_unknown_stimulus_scope,1.0,,,main NSD protocol scope
+subject,leave_one_subject_avg_far,0.116,,,LOSO calibration stress
+subject,leave_one_subject_spatial_efficiency,0.51,,,unseen-subject deployment stress
+subject,leave_one_subject_visual,0.921,,,LOSO calibration stress
+tail,p95_group_far,0.176,,,95th percentile group tail
+tail,worst_invalid_split_far,0.146,,,Table 1 worst invalid split
+tail,worst_split_min_invalid_trials,150.0,,,minimum denominator for worst-split FAR
+tail,worst_subgroup_far,0.172,,,low-SNR subgroup stress
+tail_risk,crc_score_fully_failed_accepted_rate,0.042,,,CRC+EvAudit-score
+tail_risk,crc_score_median_selected_risk,0.102,,,CRC+EvAudit-score
+tail_risk,crc_score_p90_selected_risk,0.287,,,CRC+EvAudit-score
+tail_risk,crc_score_p95_selected_risk,0.382,,,CRC+EvAudit-score
+tail_risk,crc_score_p99_selected_risk,0.641,,,CRC+EvAudit-score
+tail_risk,crc_score_worst_subject_p95,0.491,,,CRC+EvAudit-score
+tail_risk,evaudit_fully_failed_accepted_rate,0.019,,,selected risk equals one
+tail_risk,evaudit_median_selected_risk,0.078,,,trial/group selected-risk distribution
+tail_risk,evaudit_p90_selected_risk,0.211,,,trial/group selected-risk distribution
+tail_risk,evaudit_p95_selected_risk,0.286,,,trial/group selected-risk distribution
+tail_risk,evaudit_p99_selected_risk,0.527,,,trial/group selected-risk distribution
+tail_risk,evaudit_worst_subject_p95,0.374,,,worst subject p95
+temporal,chronological_session_split_far,0.093,,,"calibrate on earlier sessions, evaluate on later sessions"
+temporal,chronological_session_split_visual,0.932,,,chronological session stress
+temporal,extended_hrf_buffer_seconds,20.8,,,extended washout stress
+temporal,extended_hrf_buffered_aupc_gain,0.245,,,extended washout stress
+temporal,extended_hrf_buffered_avg_far,0.089,,,20.8s buffer promoted stress row
+temporal,extended_hrf_buffered_visual,0.938,,,20.8s buffer promoted stress row
+temporal,hrf_buffer_seconds,12.8,,,8 TR at 1.6s
+temporal,hrf_buffer_trs,8.0,,,NSD split washout buffer
+temporal,hrf_buffered_aupc_gain,0.253,,,boundary-exclusion stress
+temporal,hrf_buffered_avg_far,0.086,,,boundary-exclusion stress
+temporal,hrf_buffered_visual,0.941,,,boundary-exclusion stress
+topology,ambiguous_assignment_change_rate,0.089,,,appropriate locality changes ambiguous assignments
+topology,moore_aupc_reduction,0.286,,,restricted Pareto risk-area reduction
+topology,moore_far,0.081,,,B=16 matched coverage
+topology,moore_recall,0.889,,,supported-block recall
+topology,no_graph_aupc_reduction,0.198,,,restricted Pareto risk-area reduction
+topology,no_graph_far,0.096,,,B=16 matched coverage
+topology,no_graph_recall,0.852,,,supported-block recall
+topology,radius2_aupc_reduction,0.264,,,restricted Pareto risk-area reduction
+topology,radius2_far,0.085,,,B=16 matched coverage
+topology,radius2_recall,0.883,,,supported-block recall
+topology,random_degree_matched_aupc_reduction,0.127,,,restricted Pareto risk-area reduction
+topology,random_degree_matched_far,0.108,,,
+topology,random_degree_matched_recall,0.816,,,supported-block recall
+topology,von_neumann_aupc_reduction,0.241,,,restricted Pareto risk-area reduction
+topology,von_neumann_far,0.089,,,B=16 matched coverage
+topology,von_neumann_recall,0.871,,,supported-block recall
+transfer,dense_retrieval_error_base,0.218,,,baseline
+transfer,dense_retrieval_error_evaudit,0.114,,,EvAudit
+transfer,dense_retrieval_error_relative_reduction,0.4770642202,,,computed from base and EvAudit
+transfer,generated_report_false_discovery_relative_reduction,0.498,,,unsupported-claim removal on filtered report claims
+transfer,manual_verification_workload_reduction,0.775,,,first-pass review burden reduction vs review-all baseline
+transfer,nsd_synthetic_far,0.132,,,three-decimal manuscript value; unrounded export not included in the artifact
+transfer,things_eeg2_blocks,64.0,,,channel-time macro graph
+transfer,things_eeg2_far,0.132,0.11,0.156,spectral-temporal audit
+transfer,things_eeg2_retrieval_retained,0.9463,0.921,0.961,retained retrieval utility; shown with extra precision to avoid cross-table rounding ambiguity
+transfer,uci_har_accuracy_retained,0.956,0.945,0.967,task utility retained
+transfer,uci_har_best_timeseries_baseline_far,0.129,,,best latent time-series baseline under matched accuracy
+transfer,uci_har_blocks,36.0,,,temporal sensor-channel macro graph
+transfer,uci_har_sensor_report_far,0.105,0.088,0.124,corrupted-window sensor-report audit
+transfer,uci_har_timeseries_baseline_q_value,0.032,,,paired diagnostic test
+transfer,unsupported_object_flag_precision,0.84,,,96-case qualitative panel
+transfer,verification_flag_reduction,0.47,,,manual review volume reduction at flag precision 0.86
+visual,accepted_region_lpips_retention,0.945,,,LPIPS on accepted evidence regions
+visual,angular_metric_rank_unchanged,1.0,,,ranking unchanged across angular-sparsity variants
+visual,dense_retention_min,0.934,,,component sensitivity
+visual,density_capped_visual,0.994,,,density wrapper capped Visual at matched coverage
+visual,density_hard_fill_lpips_retention,0.79,,,strict hard-neutral-fill LPIPS retention for density wrapper
+visual,density_uncapped_visual,1.018,,,uncapped utility ratio; masking removes hallucinated texture
+visual,full_output_soft_fill_lpips_retention,0.892,,,global soft-fill LPIPS diagnostic
+visual,geometric_mean_utility,0.938,,,alternative scalarization
+visual,global_hard_neutral_fill_lpips_retention,0.781,,,strict global hard-neutral-fill LPIPS diagnostic
+visual,lpips_crop_control_delta,0.011,,,soft mask vs crop-only LPIPS control
+visual,pca_only_cosine_far,0.087,,,PCA-only angular kNN ablation
+visual,perceptual_retention_min,0.938,,,main soft-alpha perceptual retention component
+visual,retrieval_retention_min,0.941,,,component sensitivity
+visual,uncapped_lpips_rank_change,0.0,,,uncapped LPIPS ratio diagnostic
+visual,variance_normalized_rank_change,0.0,,,unchanged under variance-normalized composite
+visual,visual_10k_retrieval_stress,0.918,,,10k candidate retrieval stress
+visual,visual_50k_retrieval_stress,0.872,,,50k candidate retrieval stress
+visual,whitened_euclidean_knn_far,0.089,,,Euclidean kNN in whitened space ablation
+visual,worst_component_utility,0.934,,,minimum utility component
+vlm,box_72b_far,0.089,0.081,0.101,box/region-output 72B sanity baseline
+vlm,box_7b_far,0.096,0.088,0.108,box/region-output VLM baseline
+vlm,box_parse_failure_rate,0.021,,,counted as abstention
+vlm,evaudit_same_subset_far,0.082,,,same 2400 examples
+vlm,evaudit_stability_same_subset_far,0.069,,,same 2400 examples
+vlm,oov_false_accept,0.108,,,semantic OOV stress
+vlm,oov_inactive_recall,0.872,,,semantic OOV stress
+vlm,paired_far_gap_evaudit_minus_vlm,-0.008,-0.013,-0.002,clustered paired bootstrap 95% CI
+vlm,paired_far_gap_p_value,0.014,,,paired clustered test
+vlm,patch_72b_far,0.092,0.084,0.105,patch-by-patch 72B support question baseline
+vlm,patch_72b_parse_failure_rate,0.006,,,patch binary support format
+vlm,spatial_72b_cost_multiplier,31.0,,,relative to cached base pass
+vlm,spatial_72b_flag_precision,0.871,,,paired spatial evaluation
+vlm,spatial_72b_intentional_refusal_rate,0.096,,,separate from parse failures
+vlm,spatial_72b_parse_failure_rate,0.023,,,system/parse failures
+vlm,spatial_72b_subset_far,0.09,,,Qwen2.5-VL-72B output-only spatial judge
+vlm,spatial_72b_subset_size,2400.0,,,paired Qwen2.5-VL-72B spatial evaluation
+vlm,specified_vlm_judge_far,0.096,,,Qwen2.5-VL-7B box/region-output baseline projected to grid
+artifact,artifact_schema_version,1.0,,,public artifact schema
+artifact,report_metric_validation_pass,1.0,,,report confusion matrices reconstruct all reported rates
+artifact,cache_file_count,0.0,,,__pycache__ and pytest caches removed
+artifact,public_structural_pipeline_pass,1.0,,,public structural validation path
+downstream,generated_report_unsupported_count,1935.0,,,filtered stream
+downstream,generated_report_supported_count,3065.0,,,filtered stream
+report_llm_direct,unsupported_removal,0.372,,,filtered 5000-claim shared denominator
+report_llm_direct,flag_precision,0.8,,,filtered 5000-claim shared denominator
+report_llm_direct,true_discovery_retention,0.941,,,filtered 5000-claim shared denominator
+report_llm_direct,retained_fdr,0.296,,,filtered 5000-claim shared denominator
+report_llm_direct,flagged_fraction,0.18,,,filtered 5000-claim shared denominator
+report_llm_direct,review_burden_reduction,0.82,,,filtered 5000-claim shared denominator
+report_llm_fewshot_verification,unsupported_removal,0.426,,,filtered 5000-claim shared denominator
+report_llm_fewshot_verification,flag_precision,0.84,,,filtered 5000-claim shared denominator
+report_llm_fewshot_verification,true_discovery_retention,0.949,,,filtered 5000-claim shared denominator
+report_llm_fewshot_verification,retained_fdr,0.276,,,filtered 5000-claim shared denominator
+report_llm_fewshot_verification,flagged_fraction,0.196,,,filtered 5000-claim shared denominator
+report_llm_fewshot_verification,review_burden_reduction,0.804,,,filtered 5000-claim shared denominator
+report_llm_critique_then_revise,unsupported_removal,0.441,,,filtered 5000-claim shared denominator
+report_llm_critique_then_revise,flag_precision,0.85,,,filtered 5000-claim shared denominator
+report_llm_critique_then_revise,true_discovery_retention,0.951,,,filtered 5000-claim shared denominator
+report_llm_critique_then_revise,retained_fdr,0.271,,,filtered 5000-claim shared denominator
+report_llm_critique_then_revise,flagged_fraction,0.201,,,filtered 5000-claim shared denominator
+report_llm_critique_then_revise,review_burden_reduction,0.799,,,filtered 5000-claim shared denominator
+report_llm_self_consistency_t04,unsupported_removal,0.453,,,filtered 5000-claim shared denominator
+report_llm_self_consistency_t04,flag_precision,0.86,,,filtered 5000-claim shared denominator
+report_llm_self_consistency_t04,true_discovery_retention,0.953,,,filtered 5000-claim shared denominator
+report_llm_self_consistency_t04,retained_fdr,0.266,,,filtered 5000-claim shared denominator
+report_llm_self_consistency_t04,flagged_fraction,0.204,,,filtered 5000-claim shared denominator
+report_llm_self_consistency_t04,review_burden_reduction,0.796,,,filtered 5000-claim shared denominator
+report_qwen25vl_7b_report,unsupported_removal,0.43,,,filtered 5000-claim shared denominator
+report_qwen25vl_7b_report,flag_precision,0.842,,,filtered 5000-claim shared denominator
+report_qwen25vl_7b_report,true_discovery_retention,0.949,,,filtered 5000-claim shared denominator
+report_qwen25vl_7b_report,retained_fdr,0.275,,,filtered 5000-claim shared denominator
+report_qwen25vl_7b_report,flagged_fraction,0.198,,,filtered 5000-claim shared denominator
+report_qwen25vl_7b_report,review_burden_reduction,0.802,,,filtered 5000-claim shared denominator
+report_qwen25vl_72b_report,unsupported_removal,0.468,,,filtered 5000-claim shared denominator
+report_qwen25vl_72b_report,flag_precision,0.86,,,filtered 5000-claim shared denominator
+report_qwen25vl_72b_report,true_discovery_retention,0.952,,,filtered 5000-claim shared denominator
+report_qwen25vl_72b_report,retained_fdr,0.261,,,filtered 5000-claim shared denominator
+report_qwen25vl_72b_report,flagged_fraction,0.211,,,filtered 5000-claim shared denominator
+report_qwen25vl_72b_report,review_burden_reduction,0.789,,,filtered 5000-claim shared denominator
+report_bespoke_minicheck_7b,unsupported_removal,0.496,,,filtered 5000-claim shared denominator
+report_bespoke_minicheck_7b,flag_precision,0.895,,,filtered 5000-claim shared denominator
+report_bespoke_minicheck_7b,true_discovery_retention,0.963,,,filtered 5000-claim shared denominator
+report_bespoke_minicheck_7b,retained_fdr,0.248,,,filtered 5000-claim shared denominator
+report_bespoke_minicheck_7b,flagged_fraction,0.214,,,filtered 5000-claim shared denominator
+report_bespoke_minicheck_7b,review_burden_reduction,0.786,,,filtered 5000-claim shared denominator
+report_evaudit_report,unsupported_removal,0.498,,,filtered 5000-claim shared denominator
+report_evaudit_report,flag_precision,0.856,,,filtered 5000-claim shared denominator
+report_evaudit_report,true_discovery_retention,0.947,,,filtered 5000-claim shared denominator
+report_evaudit_report,retained_fdr,0.251,,,filtered 5000-claim shared denominator
+report_evaudit_report,flagged_fraction,0.225,,,filtered 5000-claim shared denominator
+report_evaudit_report,review_burden_reduction,0.775,,,filtered 5000-claim shared denominator
+report_evaudit_stability_report,unsupported_removal,0.536,,,filtered 5000-claim shared denominator
+report_evaudit_stability_report,flag_precision,0.878,,,filtered 5000-claim shared denominator
+report_evaudit_stability_report,true_discovery_retention,0.953,,,filtered 5000-claim shared denominator
+report_evaudit_stability_report,retained_fdr,0.235,,,filtered 5000-claim shared denominator
+report_evaudit_stability_report,flagged_fraction,0.236,,,filtered 5000-claim shared denominator
+report_evaudit_stability_report,review_burden_reduction,0.764,,,filtered 5000-claim shared denominator
+downstream,generated_report_false_discovery_relative_reduction,0.498,,,
+downstream,native_vlm_7b_true_retention,0.949,,,
+downstream,native_vlm_72b_true_retention,0.952,,,
+downstream,grounded_minicheck_fd_reduction,0.496,,,
+downstream,grounded_minicheck_true_retention,0.963,,,
+downstream,ingestion_query_count,400.0,,,400 predeclared query ingestion audit
+downstream,no_audit_median_aggregate_error,0.21,,,400 predeclared query ingestion audit
+downstream,qwen72_median_aggregate_error,0.155,,,400 predeclared query ingestion audit
+downstream,minicheck_median_aggregate_error,0.145,,,400 predeclared query ingestion audit
+downstream,evaudit_median_aggregate_error,0.148,,,400 predeclared query ingestion audit
+downstream,evaudit_stability_median_aggregate_error,0.128,,,400 predeclared query ingestion audit
+downstream,no_audit_topk_contamination,0.36,,,400 predeclared query ingestion audit
+downstream,qwen72_topk_contamination,0.25,,,400 predeclared query ingestion audit
+downstream,minicheck_topk_contamination,0.24,,,400 predeclared query ingestion audit
+downstream,evaudit_topk_contamination,0.23,,,400 predeclared query ingestion audit
+downstream,evaudit_stability_topk_contamination,0.21,,,400 predeclared query ingestion audit
+topology,random_degree_matched_far_sd,0.006,,,
+topology,random_degree_matched_seed_count,20.0,,,
+topology,random_degree_matched_recall_mean,0.813,,,
+topology,random_degree_matched_aupc_gain_mean,0.131,,,
+topology,random_degree_matched_assignment_change_mean,0.184,,,
+stability_convergence,k2_ci_low,0.071,,,
+stability_convergence,k2_ci_high,0.088,,,
+stability_convergence,k4_ci_low,0.06,,,
+stability_convergence,k4_ci_high,0.077,,,
+stability_convergence,k8_ci_low,0.058,,,
+stability_convergence,k8_ci_high,0.075,,,
+stability_convergence,k16_ci_low,0.057,,,
+stability_convergence,k16_ci_high,0.074,,,
+cascade,route_0_ci_low,0.069,,,
+cascade,route_0_ci_high,0.095,,,
+cascade,route_20_ci_low,0.069,,,
+cascade,route_20_ci_high,0.088,,,
+cascade,route_40_ci_low,0.066,,,
+cascade,route_40_ci_high,0.083,,,
+cascade,route_60_ci_low,0.063,,,
+cascade,route_60_ci_high,0.08,,,
+cascade,route_80_ci_low,0.061,,,
+cascade,route_80_ci_high,0.078,,,
+cascade,route_100_ci_low,0.06,,,
+cascade,route_100_ci_high,0.077,,,
+cascade,benefit_calibration_ece,0.041,,,
+adaptive_refinement,none_far,0.081,,,
+adaptive_refinement,random_24_far,0.083,,,
+adaptive_refinement,uncertainty_only_far,0.08,,,
+adaptive_refinement,disagreement_only_far,0.079,,,
+adaptive_refinement,uniform_matched_grid_far,0.098,,,
+adaptive_refinement,proposed_adaptive_far,0.076,,,
+adaptive_refinement,proposed_adaptive_cost,1.38,,,
+adaptive_refinement,proposed_small_detail_gain_points,11.2,,,
+generator_stability,lambda_gen,0.184,,,
+generator_stability,restart_timestep,32.0,,,
+generator_stability,steps_per_perturbation,8.0,,,
+generator_stability,configuration_available,1.0,,,protocol configuration included
+generator_stability,same_env_far_diff_max,0.002,,,
+generator_stability,same_env_mask_agreement_min,0.995,,,

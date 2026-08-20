@@ -1,0 +1,39 @@
+{
+  "decoder_sha256": "a546e9781d042c56bd6fd435e1dcbdcab126af98523a92cf594fd724546d0dbe",
+  "scheduler": "DDIM late restart",
+  "restart_timestep": 32,
+  "steps_per_perturbation": 8,
+  "conditioning_fixed": true,
+  "crop_jitter": false,
+  "guidance_multipliers": [
+    0.95,
+    1.0,
+    1.05,
+    1.1
+  ],
+  "latent_noise_scales": [
+    0.01,
+    0.014,
+    0.018,
+    0.022
+  ],
+  "seed_derivation": "sha256(trial_id,K,k)",
+  "lambda_gen": 0.184,
+  "image_tower_revision": "frozen-openclip-vit-bigG-14",
+  "drift_metric": "cosine drift over frozen image-tower block features",
+  "same_environment_reproducibility": {
+    "far_diff_max": 0.002,
+    "retention_diff_max": 0.003,
+    "score_spearman_min": 0.995,
+    "mask_agreement_min": 0.995
+  },
+  "independent_seed_family_k4": {
+    "far": 0.07,
+    "retention": 0.94,
+    "rank_correlation": 0.92,
+    "mask_agreement": 0.9,
+    "far_diff_vs_original": 0.002
+  },
+  "fixed_threshold_operator_reject_only": true,
+  "schema_version": "1.0"
+}

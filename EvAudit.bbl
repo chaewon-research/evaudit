@@ -1,0 +1,315 @@
+%%% -*-BibTeX-*-
+%%% Do NOT edit. File created by BibTeX with style
+%%% ACM-Reference-Format-Journals [18-Jan-2012].
+
+\begin{thebibliography}{23}
+
+%%% ====================================================================
+%%% NOTE TO THE USER: you can override these defaults by providing
+%%% customized versions of any of these macros before the \bibliography
+%%% command.  Each of them MUST provide its own final punctuation,
+%%% except for \shownote{} and \showURL{}.  The latter two
+%%% do not use final punctuation, in order to avoid confusing it with
+%%% the Web address.
+%%%
+%%% To suppress output of a particular field, define its macro to expand
+%%% to an empty string, or better, \unskip, like this:
+%%%
+%%% \newcommand{\showURL}[1]{\unskip}   % LaTeX syntax
+%%%
+%%% \def \showURL #1{\unskip}           % plain TeX syntax
+%%%
+%%% ====================================================================
+
+\ifx \showCODEN    \undefined \def \showCODEN     #1{\unskip}     \fi
+\ifx \showISBNx    \undefined \def \showISBNx     #1{\unskip}     \fi
+\ifx \showISBNxiii \undefined \def \showISBNxiii  #1{\unskip}     \fi
+\ifx \showISSN     \undefined \def \showISSN      #1{\unskip}     \fi
+\ifx \showLCCN     \undefined \def \showLCCN      #1{\unskip}     \fi
+\ifx \shownote     \undefined \def \shownote      #1{#1}          \fi
+\ifx \showarticletitle \undefined \def \showarticletitle #1{#1}   \fi
+\ifx \showURL      \undefined \def \showURL       {\relax}        \fi
+% The following commands are used for tagged output and should be
+% invisible to TeX
+\providecommand\bibfield[2]{#2}
+\providecommand\bibinfo[2]{#2}
+\providecommand\natexlab[1]{#1}
+\providecommand\showeprint[2][]{arXiv:#2}
+
+\bibitem[Allen et~al\mbox{.}(2022)]%
+        {allen2022nsd}
+\bibfield{author}{\bibinfo{person}{Emily~J Allen}, \bibinfo{person}{Ghislain
+  St-Yves}, \bibinfo{person}{Yihan Wu}, \bibinfo{person}{Jesse~L Breedlove},
+  \bibinfo{person}{Jacob~S Prince}, \bibinfo{person}{Logan~T Dowdle},
+  {et~al\mbox{.}}} \bibinfo{year}{2022}\natexlab{}.
+\newblock \showarticletitle{A massive 7T fMRI dataset to bridge cognitive
+  neuroscience and artificial intelligence}.
+\newblock \bibinfo{journal}{\emph{Nature Neuroscience}}  \bibinfo{volume}{25}
+  (\bibinfo{year}{2022}), \bibinfo{pages}{116--126}.
+\newblock
+
+
+\bibitem[Angelopoulos et~al\mbox{.}(2024)]%
+        {angelopoulos2024crc}
+\bibfield{author}{\bibinfo{person}{Anastasios~N Angelopoulos},
+  \bibinfo{person}{Stephen Bates}, \bibinfo{person}{Adam Fisch},
+  \bibinfo{person}{Lihua Lei}, {and} \bibinfo{person}{Tal Schuster}.}
+  \bibinfo{year}{2024}\natexlab{}.
+\newblock \showarticletitle{Conformal Risk Control}. In
+  \bibinfo{booktitle}{\emph{International Conference on Learning
+  Representations}}.
+\newblock
+
+
+\bibitem[Anguita et~al\mbox{.}(2013)]%
+        {anguita2013har}
+\bibfield{author}{\bibinfo{person}{Davide Anguita}, \bibinfo{person}{Alessandro
+  Ghio}, \bibinfo{person}{Luca Oneto}, \bibinfo{person}{Xavier Parra}, {and}
+  \bibinfo{person}{Jorge~Luis Reyes-Ortiz}.} \bibinfo{year}{2013}\natexlab{}.
+\newblock \showarticletitle{A Public Domain Dataset for Human Activity
+  Recognition Using Smartphones}. In \bibinfo{booktitle}{\emph{Proceedings of
+  the 21st European Symposium on Artificial Neural Networks, Computational
+  Intelligence and Machine Learning}}. \bibinfo{pages}{437--442}.
+\newblock
+\urldef\tempurl%
+\url{https://www.esann.org/sites/default/files/proceedings/legacy/es2013-84.pdf}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Bai et~al\mbox{.}(2025)]%
+        {qwen25vl2025}
+\bibfield{author}{\bibinfo{person}{Shuai Bai}, \bibinfo{person}{Keqin Chen},
+  \bibinfo{person}{Xuejing Liu}, {et~al\mbox{.}}}
+  \bibinfo{year}{2025}\natexlab{}.
+\newblock \showarticletitle{Qwen2.5-VL Technical Report}.
+\newblock \bibinfo{journal}{\emph{arXiv preprint arXiv:2502.13923}}
+  (\bibinfo{year}{2025}).
+\newblock
+
+
+\bibitem[Farquhar et~al\mbox{.}(2024)]%
+        {farquhar2024semantic}
+\bibfield{author}{\bibinfo{person}{Sebastian Farquhar}, \bibinfo{person}{Jannik
+  Kossen}, \bibinfo{person}{Lorenz Kuhn}, {and} \bibinfo{person}{Yarin Gal}.}
+  \bibinfo{year}{2024}\natexlab{}.
+\newblock \showarticletitle{Detecting hallucinations in large language models
+  using semantic entropy}.
+\newblock \bibinfo{journal}{\emph{Nature}}  \bibinfo{volume}{630}
+  (\bibinfo{year}{2024}), \bibinfo{pages}{625--630}.
+\newblock
+
+
+\bibitem[Geifman and El-Yaniv(2019)]%
+        {geifman2019selectivenet}
+\bibfield{author}{\bibinfo{person}{Yonatan Geifman} {and} \bibinfo{person}{Ran
+  El-Yaniv}.} \bibinfo{year}{2019}\natexlab{}.
+\newblock \showarticletitle{SelectiveNet: A Deep Neural Network with an
+  Integrated Reject Option}. In \bibinfo{booktitle}{\emph{International
+  Conference on Machine Learning}}. \bibinfo{pages}{2151--2159}.
+\newblock
+
+
+\bibitem[Gifford et~al\mbox{.}(2026)]%
+        {gifford2026synthetic}
+\bibfield{author}{\bibinfo{person}{Alessandro~T Gifford},
+  \bibinfo{person}{Radoslaw~M Cichy}, \bibinfo{person}{Thomas Naselaris}, {and}
+  \bibinfo{person}{Kendrick Kay}.} \bibinfo{year}{2026}\natexlab{}.
+\newblock \showarticletitle{A 7T fMRI dataset of synthetic images for
+  out-of-distribution modeling of vision}.
+\newblock \bibinfo{journal}{\emph{Nature Communications}}
+  (\bibinfo{year}{2026}).
+\newblock
+
+
+\bibitem[Gifford et~al\mbox{.}(2022)]%
+        {gifford2022things}
+\bibfield{author}{\bibinfo{person}{Alessandro~T Gifford},
+  \bibinfo{person}{Kshitij Dwivedi}, \bibinfo{person}{Gemma Roig}, {and}
+  \bibinfo{person}{Radoslaw~M Cichy}.} \bibinfo{year}{2022}\natexlab{}.
+\newblock \showarticletitle{A large and rich EEG dataset for modeling human
+  visual object recognition}.
+\newblock \bibinfo{journal}{\emph{NeuroImage}}  \bibinfo{volume}{264}
+  (\bibinfo{year}{2022}), \bibinfo{pages}{119754}.
+\newblock
+
+
+\bibitem[Lakshminarayanan et~al\mbox{.}(2017)]%
+        {lakshminarayanan2017ensemble}
+\bibfield{author}{\bibinfo{person}{Balaji Lakshminarayanan},
+  \bibinfo{person}{Alexander Pritzel}, {and} \bibinfo{person}{Charles
+  Blundell}.} \bibinfo{year}{2017}\natexlab{}.
+\newblock \showarticletitle{Simple and Scalable Predictive Uncertainty
+  Estimation using Deep Ensembles}. In \bibinfo{booktitle}{\emph{Advances in
+  Neural Information Processing Systems}}.
+\newblock
+
+
+\bibitem[Lee et~al\mbox{.}(2018)]%
+        {lee2018mahalanobis}
+\bibfield{author}{\bibinfo{person}{Kimin Lee}, \bibinfo{person}{Kibok Lee},
+  \bibinfo{person}{Honglak Lee}, {and} \bibinfo{person}{Jinwoo Shin}.}
+  \bibinfo{year}{2018}\natexlab{}.
+\newblock \showarticletitle{A Simple Unified Framework for Detecting
+  Out-of-Distribution Samples and Adversarial Attacks}. In
+  \bibinfo{booktitle}{\emph{Advances in Neural Information Processing
+  Systems}}.
+\newblock
+
+
+\bibitem[Li et~al\mbox{.}(2023)]%
+        {li2023pope}
+\bibfield{author}{\bibinfo{person}{Yifan Li} {et~al\mbox{.}}}
+  \bibinfo{year}{2023}\natexlab{}.
+\newblock \showarticletitle{Evaluating Object Hallucination in Large
+  Vision-Language Models}. In \bibinfo{booktitle}{\emph{Conference on Empirical
+  Methods in Natural Language Processing}}.
+\newblock
+
+
+\bibitem[Lu et~al\mbox{.}(2023)]%
+        {minddiffuser2023}
+\bibfield{author}{\bibinfo{person}{Yizhuo Lu}, \bibinfo{person}{Changde Du},
+  \bibinfo{person}{Qiongyi Zhou}, \bibinfo{person}{Dianpeng Wang}, {and}
+  \bibinfo{person}{Huiguang He}.} \bibinfo{year}{2023}\natexlab{}.
+\newblock \showarticletitle{MindDiffuser: Controlled Image Reconstruction from
+  Human Brain Activity with Semantic and Structural Diffusion}. In
+  \bibinfo{booktitle}{\emph{Proceedings of the 31st ACM International
+  Conference on Multimedia}}. \bibinfo{pages}{5899--5908}.
+\newblock
+\href{https://doi.org/10.1145/3581783.3613832}{doi:\nolinkurl{10.1145/3581783.3613832}}
+
+
+\bibitem[Min et~al\mbox{.}(2023)]%
+        {min2023factscore}
+\bibfield{author}{\bibinfo{person}{Sewon Min}, \bibinfo{person}{Kalpesh
+  Krishna}, \bibinfo{person}{Xinxi Lyu}, \bibinfo{person}{Mike Lewis},
+  \bibinfo{person}{Wen-tau Yih}, \bibinfo{person}{Pang~Wei Koh},
+  \bibinfo{person}{Mohit Iyyer}, \bibinfo{person}{Luke Zettlemoyer}, {and}
+  \bibinfo{person}{Hannaneh Hajishirzi}.} \bibinfo{year}{2023}\natexlab{}.
+\newblock \showarticletitle{FActScore: Fine-grained Atomic Evaluation of
+  Factual Precision in Long Form Text Generation}. In
+  \bibinfo{booktitle}{\emph{Proceedings of the 2023 Conference on Empirical
+  Methods in Natural Language Processing}}. \bibinfo{pages}{12076--12100}.
+\newblock
+\href{https://doi.org/10.18653/v1/2023.emnlp-main.741}{doi:\nolinkurl{10.18653/v1/2023.emnlp-main.741}}
+
+
+\bibitem[Rohrbach et~al\mbox{.}(2018)]%
+        {rohrbach2018object}
+\bibfield{author}{\bibinfo{person}{Anna Rohrbach}, \bibinfo{person}{Lisa~Anne
+  Hendricks}, \bibinfo{person}{Kaylee Burns}, \bibinfo{person}{Trevor Darrell},
+  {and} \bibinfo{person}{Kate Saenko}.} \bibinfo{year}{2018}\natexlab{}.
+\newblock \showarticletitle{Object Hallucination in Image Captioning}. In
+  \bibinfo{booktitle}{\emph{Conference on Empirical Methods in Natural Language
+  Processing}}.
+\newblock
+
+
+\bibitem[Schmidl et~al\mbox{.}(2022)]%
+        {schmidl2022anomaly}
+\bibfield{author}{\bibinfo{person}{Sebastian Schmidl}, \bibinfo{person}{Phillip
+  Wenig}, {and} \bibinfo{person}{Thorsten Papenbrock}.}
+  \bibinfo{year}{2022}\natexlab{}.
+\newblock \showarticletitle{Anomaly Detection in Time Series: A Comprehensive
+  Evaluation}.
+\newblock \bibinfo{journal}{\emph{Proceedings of the VLDB Endowment}}
+  \bibinfo{volume}{15}, \bibinfo{number}{9} (\bibinfo{year}{2022}),
+  \bibinfo{pages}{1779--1797}.
+\newblock
+
+
+\bibitem[Scotti et~al\mbox{.}(2024)]%
+        {scotti2024mindeye2}
+\bibfield{author}{\bibinfo{person}{Paul~S Scotti} {et~al\mbox{.}}}
+  \bibinfo{year}{2024}\natexlab{}.
+\newblock \showarticletitle{MindEye2: Shared-Subject Models Enable
+  fMRI-to-Image with 1 Hour of Data}. In
+  \bibinfo{booktitle}{\emph{International Conference on Machine Learning}}.
+  \bibinfo{pages}{44038--44059}.
+\newblock
+
+
+\bibitem[Scotti et~al\mbox{.}(2023)]%
+        {scotti2023mindeye}
+\bibfield{author}{\bibinfo{person}{Paul~S Scotti}, \bibinfo{person}{Aria
+  Banerjee}, \bibinfo{person}{Jeff Goode}, \bibinfo{person}{Stepan Shabalin},
+  \bibinfo{person}{Aleksei Nguyen}, {et~al\mbox{.}}}
+  \bibinfo{year}{2023}\natexlab{}.
+\newblock \showarticletitle{Reconstructing the Mind's Eye: fMRI-to-Image with
+  Contrastive Learning and Diffusion Priors}. In
+  \bibinfo{booktitle}{\emph{Advances in Neural Information Processing
+  Systems}}.
+\newblock
+
+
+\bibitem[Shen et~al\mbox{.}(2019)]%
+        {shen2019end}
+\bibfield{author}{\bibinfo{person}{Guohua Shen}, \bibinfo{person}{Tomoyasu
+  Horikawa}, \bibinfo{person}{Kei Majima}, {and} \bibinfo{person}{Yukiyasu
+  Kamitani}.} \bibinfo{year}{2019}\natexlab{}.
+\newblock \showarticletitle{End-to-End Deep Image Reconstruction From Human
+  Brain Activity}. In \bibinfo{booktitle}{\emph{Frontiers in Computational
+  Neuroscience}}.
+\newblock
+
+
+\bibitem[Shirakawa et~al\mbox{.}(2024)]%
+        {shirakawa2024spurious}
+\bibfield{author}{\bibinfo{person}{K Shirakawa} {et~al\mbox{.}}}
+  \bibinfo{year}{2024}\natexlab{}.
+\newblock \showarticletitle{Spurious reconstruction from brain activity}.
+\newblock \bibinfo{journal}{\emph{arXiv preprint arXiv:2405.10078}}
+  (\bibinfo{year}{2024}).
+\newblock
+
+
+\bibitem[Takagi and Nishimoto(2023)]%
+        {takagi2023highres}
+\bibfield{author}{\bibinfo{person}{Yu Takagi} {and} \bibinfo{person}{Shinji
+  Nishimoto}.} \bibinfo{year}{2023}\natexlab{}.
+\newblock \showarticletitle{High-resolution image reconstruction with latent
+  diffusion models from human brain activity}. In
+  \bibinfo{booktitle}{\emph{IEEE/CVF Conference on Computer Vision and Pattern
+  Recognition}}. \bibinfo{pages}{14453--14463}.
+\newblock
+
+
+\bibitem[Tang et~al\mbox{.}(2024)]%
+        {tang2024minicheck}
+\bibfield{author}{\bibinfo{person}{Liyan Tang}, \bibinfo{person}{Philippe
+  Laban}, {and} \bibinfo{person}{Greg Durrett}.}
+  \bibinfo{year}{2024}\natexlab{}.
+\newblock \showarticletitle{MiniCheck: Efficient Fact-Checking of LLMs on
+  Grounding Documents}. In \bibinfo{booktitle}{\emph{Proceedings of the 2024
+  Conference on Empirical Methods in Natural Language Processing}}.
+  \bibinfo{pages}{8818--8847}.
+\newblock
+\href{https://doi.org/10.18653/v1/2024.emnlp-main.499}{doi:\nolinkurl{10.18653/v1/2024.emnlp-main.499}}
+
+
+\bibitem[Tuli et~al\mbox{.}(2022)]%
+        {tuli2022tranad}
+\bibfield{author}{\bibinfo{person}{Shreshth Tuli}, \bibinfo{person}{Giuliano
+  Casale}, {and} \bibinfo{person}{Nicholas~R Jennings}.}
+  \bibinfo{year}{2022}\natexlab{}.
+\newblock \showarticletitle{TranAD: Deep Transformer Networks for Anomaly
+  Detection in Multivariate Time Series Data}.
+\newblock \bibinfo{journal}{\emph{Proceedings of the VLDB Endowment}}
+  \bibinfo{volume}{15}, \bibinfo{number}{6} (\bibinfo{year}{2022}),
+  \bibinfo{pages}{1201--1214}.
+\newblock
+
+
+\bibitem[Xu et~al\mbox{.}(2022)]%
+        {xu2021anomaly}
+\bibfield{author}{\bibinfo{person}{Jiehui Xu}, \bibinfo{person}{Haixu Wu},
+  \bibinfo{person}{Jianmin Wang}, {and} \bibinfo{person}{Mingsheng Long}.}
+  \bibinfo{year}{2022}\natexlab{}.
+\newblock \showarticletitle{Anomaly Transformer: Time Series Anomaly Detection
+  with Association Discrepancy}. In \bibinfo{booktitle}{\emph{International
+  Conference on Learning Representations}}.
+\newblock
+
+
+\end{thebibliography}

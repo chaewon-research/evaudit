@@ -1,0 +1,7 @@
+Given normalized evidence tags, block identifiers, and a generated claim:
+1. Identify every atomic proposition in the claim.
+2. For each proposition, cite the exact supporting tag/block or state that support is absent.
+3. Return SUPPORTED only if every proposition is supported.
+4. Return UNSUPPORTED if any proposition conflicts with or exceeds the evidence.
+5. Return UNCERTAIN when the evidence is ambiguous rather than contradictory.
+Use the evidence interface only; do not rely on world knowledge or visual plausibility.

@@ -1,0 +1,9 @@
+category,n_available,n_shown,accepted_region_precision,unsupported_flag_precision,selection_rule
+clear_success,16,2,0.86,0.83,pre-registered stratified sample before final mask inspection
+semantic_success_spatial_uncertain,16,2,0.82,0.84,pre-registered stratified sample before final mask inspection
+prompt_prior_conflict,16,2,0.8,0.88,pre-registered stratified sample before final mask inspection
+nsd_synthetic_conservative,16,2,0.83,0.85,pre-registered stratified sample before final mask inspection
+nsd_imagery_abstention,16,2,0.81,0.82,pre-registered stratified sample before final mask inspection
+failure_case,16,2,0.79,0.82,pre-registered stratified sample before final mask inspection
+overall,96,12,0.82,0.84,macro-average over six categories
+false_accept_proxy_confident,8,1,0.82,0.84,pre-registered false-accept sample before final mask inspection

@@ -1,0 +1,12 @@
+Task: verify whether a generated claim is supported by the normalized evidence tags and block identifiers.
+
+Return exactly one label: SUPPORTED, UNSUPPORTED, or UNCERTAIN, followed by one sentence citing the decisive evidence tag or missing support.
+
+Examples:
+1. Evidence: object=dog, blocks=5,6; Claim: "A dog is present." -> SUPPORTED
+2. Evidence: object=car, blocks=9,10; Claim: "A bicycle is present." -> UNSUPPORTED
+3. Evidence: scene=street; Claim: "The street is wet." -> UNCERTAIN
+4. Evidence: count(person)=2; Claim: "Three people are visible." -> UNSUPPORTED
+5. Evidence: relation(cup,on,table); Claim: "A cup is on a table." -> SUPPORTED
+
+Apply the same rule to the next evidence/claim pair. Do not infer facts absent from the evidence tags.

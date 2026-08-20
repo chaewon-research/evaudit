@@ -1,0 +1,10 @@
+{
+  "method_id": "evaudit_latent_gate",
+  "method_name": "EvAudit latent gate",
+  "model_revision": "evaudit-latent-gate",
+  "prompt_sha256": "b9ff09ab34850a3bcb01683fdbb2bf2aa78563c2a875b10e26c3192649cfce4f",
+  "threshold_source": "validation_only",
+  "raw_predictions_included": false,
+  "cluster_bootstrap_included": false,
+  "aggregate_counts_file": "report_confusion_counts.csv"
+}

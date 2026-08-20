@@ -1,0 +1,10 @@
+{
+  "method_id": "self_consistency_t04",
+  "method_name": "Self-consistency T=.4",
+  "model_revision": "llama3-8b",
+  "prompt_sha256": "0e7132f2acead91aba9d79848c26bd9bee0e3a2cf15a76660b3a488e4627a5e1",
+  "threshold_source": "validation_only",
+  "raw_predictions_included": false,
+  "cluster_bootstrap_included": false,
+  "aggregate_counts_file": "report_confusion_counts.csv"
+}

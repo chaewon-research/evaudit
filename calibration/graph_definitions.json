@@ -1,0 +1,21 @@
+{
+  "nsd": {
+    "B": 16,
+    "main": "moore_8_neighbor",
+    "alternatives": [
+      "radius2",
+      "von_neumann_4_neighbor",
+      "none",
+      "degree_matched_random"
+    ]
+  },
+  "things_eeg2": {
+    "B": 64,
+    "topology": "channel_time"
+  },
+  "uci_har": {
+    "B": 36,
+    "topology": "sensor_time"
+  },
+  "schema_version": "1.0"
+}

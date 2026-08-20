@@ -1,0 +1,17 @@
+method,avg_far,avg_far_ci_low,avg_far_ci_high,worst_split_far,visual,visual_ci_low,visual_ci_high,cost_multiplier
+MindEye2+density,0.272,0.248,0.301,0.342,1.0,0.991,1.0,1.0
+Shallow readout ensemble,0.185,0.164,0.209,0.254,0.97,0.952,0.982,1.06
+True diffusion ensemble K=2,0.161,0.145,0.181,0.232,0.959,0.948,0.968,2.0
+True diffusion ensemble K=3,0.148,0.132,0.166,0.214,0.958,0.947,0.967,3.0
+True diffusion ensemble K=8,0.126,0.115,0.142,0.19,0.96,0.948,0.97,7.8
+Mahalanobis/OOD,0.178,0.158,0.199,0.241,0.96,0.946,0.972,1.04
+SelectiveNet-adapted,0.15,0.133,0.169,0.214,0.95,0.934,0.964,1.08
+Standard CRC wrapper,0.157,0.139,0.176,0.22,0.96,0.944,0.971,1.06
+CRC+EvAudit-score,0.098,0.086,0.112,0.169,0.957,0.942,0.97,1.08
+7B VLM region judge,0.096,0.088,0.108,0.162,0.95,0.934,0.962,9.8
+EvAudit formal monotone,0.09,0.073,0.105,0.151,0.94,0.924,0.954,1.14
+EvAudit,0.081,0.062,0.095,0.146,0.946,0.939,0.958,1.14
+EvAudit + stability,0.068,0.054,0.083,0.128,0.939,0.926,0.951,2.6
+CRC+EvAudit-score + stability,0.083,0.071,0.096,0.151,0.951,0.936,0.963,2.55
+Patch-by-patch 72B VLM support judge,0.092,0.084,0.105,0.158,0.948,0.932,0.96,13.6
+72B VLM spatial subset,0.090,0.084,0.096,0.157,0.948,0.936,0.96,31.0

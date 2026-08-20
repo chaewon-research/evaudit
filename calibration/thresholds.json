@@ -1,0 +1,14 @@
+{
+  "lambda_sem": 0.462,
+  "lambda_spat": 0.517,
+  "lambda_gen": 0.184,
+  "lambda_shift_quantile": 0.994,
+  "risk_target_tau": 0.15,
+  "coverage_floor_spatial": 0.5,
+  "coverage_floor_semantic": 0.85,
+  "conditional_exact_empty_cap": 0.05,
+  "conditional_near_empty_cap": 0.12,
+  "escalation_route_fraction_main": 0.6,
+  "schema_version": "1.0",
+  "stability_K_main": 4
+}

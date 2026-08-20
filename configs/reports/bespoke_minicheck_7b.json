@@ -1,0 +1,10 @@
+{
+  "method_id": "bespoke_minicheck_7b",
+  "method_name": "Bespoke-MiniCheck-7B",
+  "model_revision": "Llama-3.1-Bespoke-MiniCheck-7B",
+  "prompt_sha256": "424c037d5abf8cde4d4881783eaf78b0b4498e38810452ced71307fd45199748",
+  "threshold_source": "validation_only",
+  "raw_predictions_included": false,
+  "cluster_bootstrap_included": false,
+  "aggregate_counts_file": "report_confusion_counts.csv"
+}

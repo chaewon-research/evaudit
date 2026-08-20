@@ -1,0 +1,16 @@
+{
+  "report_generator": "Llama-3-8B-Instruct",
+  "temperature": 0,
+  "repetition_penalty": 1.0,
+  "max_new_tokens": 192,
+  "claim_types": [
+    "object",
+    "scene",
+    "attribute",
+    "relation",
+    "uncertainty"
+  ],
+  "held_out_claim_count": 5000,
+  "flag_precision_floor": 0.86,
+  "decoding": "greedy"
+}

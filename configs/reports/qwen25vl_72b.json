@@ -1,0 +1,10 @@
+{
+  "method_id": "qwen25vl_72b",
+  "method_name": "Qwen2.5-VL-72B",
+  "model_revision": "qwen2.5-vl-72b",
+  "prompt_sha256": "471d1e5cc6b34cc9001d10e82ec80c44e5da3518f022f8b8834d1a342282c589",
+  "threshold_source": "validation_only",
+  "raw_predictions_included": false,
+  "cluster_bootstrap_included": false,
+  "aggregate_counts_file": "report_confusion_counts.csv"
+}

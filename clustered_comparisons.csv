@@ -1,0 +1,5 @@
+comparison,estimate,lower_ci,upper_ci,p_value,cluster_unit,note
+EvAudit minus CRC+EvAudit-score FAR,-0.017,-0.027,-0.007,0.009,subject x condition,hierarchical paired bootstrap
+EvAudit minus Qwen2.5-VL-72B FAR,-0.008,-0.014,-0.002,0.016,subject x source example,paired clustered bootstrap
+EvAudit minus strongest self-correction removal points,4.5,1.2,7.8,0.008,source report,paired clustered bootstrap
+EvAudit minus Qwen2.5-VL-72B human-majority removal points,0.9,-2.8,4.6,0.63,source report,human-majority subset; comparable removal

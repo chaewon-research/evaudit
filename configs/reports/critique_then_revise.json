@@ -1,0 +1,10 @@
+{
+  "method_id": "critique_then_revise",
+  "method_name": "Critique-then-revise",
+  "model_revision": "llama3-8b",
+  "prompt_sha256": "cc33f078f94dadcaf5bba1a6858106c8a5c7730339b726142753e3528a564109",
+  "threshold_source": "validation_only",
+  "raw_predictions_included": false,
+  "cluster_bootstrap_included": false,
+  "aggregate_counts_file": "report_confusion_counts.csv"
+}
